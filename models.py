@@ -158,7 +158,7 @@ class CDEFunc(nn.Module):
 
 
 
-# ============== 修复 NeuralCDE 类 ==============
+# ============== NeuralCDE ==============
 
 class NeuralCDE(nn.Module):
     """
