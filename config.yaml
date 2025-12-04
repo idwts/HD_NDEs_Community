@@ -1,0 +1,39 @@
+# HD-NDEs Configuration
+
+# PCA settings
+pca_dim: 1024
+
+# Model architecture
+latent_dim: 128
+hidden_dim: 256
+
+# Neural ODE
+ode:
+  f_layers: 10
+  activation: tanh
+  solver: rk4
+  step_size: 1.0
+
+# Neural CDE  
+cde:
+  f_layers: 8
+  activation: relu
+  solver: rk4
+  step_size: 1.0
+
+# Neural SDE
+sde:
+  drift_layers: 10
+  diffusion_layers: 4
+  activation: relu
+  solver: euler
+  step_size: 1.0
+
+# Training
+lr: 0.001
+batch_size: 32
+max_epoch: 50
+weight_decay: 0.00001
+grad_clip: 1.0
+early_stopping: 50
+seed: 42
